@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/fltxhle/100xluckbloxfruit/refs/heads/main/lua"))()
